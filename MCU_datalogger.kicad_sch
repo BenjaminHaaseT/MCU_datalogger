@@ -2446,7 +2446,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 162.56 64.7699 0)
 			(effects
 				(font
@@ -2480,6 +2480,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 158.75 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 158.75 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2516,7 +2532,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "330 Ohm"
 			(at 243.84 82.5499 0)
 			(effects
 				(font
@@ -2552,6 +2568,22 @@
 				(hide yes)
 			)
 		)
+		(property "Custom Field" ""
+			(at 241.3 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 241.3 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b635744a-c57a-4e63-b7ae-e313c4159bba")
 		)
@@ -2569,7 +2601,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 124.46 162.56 0)
+		(at 106.68 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2578,7 +2610,7 @@
 		(fields_autoplaced yes)
 		(uuid "1237a8e6-8886-4b3a-8f28-4ce5ead404f4")
 		(property "Reference" "R3"
-			(at 127 161.2899 0)
+			(at 109.22 161.2899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2586,8 +2618,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 127 163.8299 0)
+		(property "Value" "4.7k Ohm"
+			(at 109.22 163.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2596,7 +2628,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.476 162.814 90)
+			(at 107.696 162.814 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2605,7 +2637,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.46 162.56 0)
+			(at 106.68 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2614,12 +2646,28 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 124.46 162.56 0)
+			(at 106.68 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 106.68 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 106.68 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2780,7 +2828,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 106.68 43.18 0)
+		(at 107.95 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2789,7 +2837,7 @@
 		(fields_autoplaced yes)
 		(uuid "4256551d-079a-4c52-be29-f300ba68324a")
 		(property "Reference" "R2"
-			(at 109.22 41.9099 0)
+			(at 110.49 41.9099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2797,8 +2845,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 109.22 44.4499 0)
+		(property "Value" "10k Ohm"
+			(at 110.49 44.4499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2807,7 +2855,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.696 43.434 90)
+			(at 108.966 43.434 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2816,7 +2864,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 43.18 0)
+			(at 107.95 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2825,12 +2873,28 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 106.68 43.18 0)
+			(at 107.95 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 107.95 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 107.95 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2850,7 +2914,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 63.5 160.02 0)
+		(at 45.72 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2859,7 +2923,7 @@
 		(fields_autoplaced yes)
 		(uuid "4dc739b2-e2ca-485a-b7c5-4a279df23030")
 		(property "Reference" "U1"
-			(at 65.6433 149.86 0)
+			(at 47.8633 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2868,7 +2932,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 65.6433 152.4 0)
+			(at 47.8633 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2877,7 +2941,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 160.02 0)
+			(at 45.72 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2886,7 +2950,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 63.5 160.02 0)
+			(at 45.72 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2895,7 +2959,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 63.5 160.02 0)
+			(at 45.72 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2938,7 +3002,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 137.16 162.56 0)
+		(at 123.19 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2947,7 +3011,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ec88d39-0b20-48c4-af7d-cdf08119e301")
 		(property "Reference" "R4"
-			(at 139.7 161.2899 0)
+			(at 125.73 161.2899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2955,8 +3019,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 139.7 163.8299 0)
+		(property "Value" "4.7k Ohm"
+			(at 125.73 163.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2965,7 +3029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.176 162.814 90)
+			(at 124.206 162.814 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2974,7 +3038,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 137.16 162.56 0)
+			(at 123.19 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2983,12 +3047,28 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 137.16 162.56 0)
+			(at 123.19 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 123.19 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 123.19 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3303,7 +3383,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "330 Ohm"
 			(at 172.72 49.1149 90)
 			(effects
 				(font
@@ -3336,6 +3416,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 172.72 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 172.72 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3419,7 +3515,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 101.6 160.02 0)
+		(at 83.82 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3428,7 +3524,7 @@
 		(fields_autoplaced yes)
 		(uuid "859f1f1e-e594-4f4d-a15f-bce6d7d13183")
 		(property "Reference" "U3"
-			(at 103.7433 149.86 0)
+			(at 85.9633 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3437,7 +3533,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 103.7433 152.4 0)
+			(at 85.9633 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3446,7 +3542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 160.02 0)
+			(at 83.82 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3455,7 +3551,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 101.6 160.02 0)
+			(at 83.82 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3464,7 +3560,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 101.6 160.02 0)
+			(at 83.82 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3507,7 +3603,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 99.06 43.18 0)
+		(at 93.98 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3515,7 +3611,7 @@
 		(dnp no)
 		(uuid "9f921e8d-8ee3-4fba-8f09-33a4b531b5c9")
 		(property "Reference" "R1"
-			(at 101.5366 41.639 0)
+			(at 96.4566 41.639 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3523,8 +3619,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 101.5366 44.179 0)
+		(property "Value" "10k Ohm"
+			(at 96.4566 44.179 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3533,7 +3629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.076 43.434 90)
+			(at 94.996 43.434 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3542,7 +3638,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 43.18 0)
+			(at 93.98 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3551,12 +3647,28 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 99.06 43.18 0)
+			(at 93.98 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 93.98 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 93.98 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3972,7 +4084,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "10k Ohm"
 			(at 187.96 83.82 90)
 			(effects
 				(font
@@ -4005,6 +4117,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 187.96 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 187.96 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4041,7 +4169,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 162.56 81.2799 0)
 			(effects
 				(font
@@ -4075,6 +4203,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 158.75 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 158.75 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4111,7 +4255,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 255.27 52.4509 0)
 			(effects
 				(font
@@ -4147,6 +4291,22 @@
 				(hide yes)
 			)
 		)
+		(property "Custom Field" ""
+			(at 251.46 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 251.46 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "55bfc8dd-5087-4e84-9201-4f5a298cfd1c")
 		)
@@ -4180,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 187.96 31.75 90)
 			(effects
 				(font
@@ -4213,6 +4373,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 187.96 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 187.96 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4249,7 +4425,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 MHz"
 			(at 173.99 73.6599 90)
 			(effects
 				(font
@@ -4283,6 +4459,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 170.18 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 170.18 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4319,7 +4511,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "32.768 KHz"
 			(at 35.56 45.7199 90)
 			(effects
 				(font
@@ -4355,6 +4547,22 @@
 				(hide yes)
 			)
 		)
+		(property "Custom Field" ""
+			(at 31.75 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 31.75 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6d1ad08-c653-4ca0-9cf0-6e03739a7e03")
 		)
@@ -4372,7 +4580,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 121.92 43.18 0)
+		(at 124.46 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4381,7 +4589,7 @@
 		(fields_autoplaced yes)
 		(uuid "f85d39ec-c150-4e08-b64b-97a237f667d4")
 		(property "Reference" "C1"
-			(at 125.73 41.9099 0)
+			(at 128.27 41.9099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4389,8 +4597,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 125.73 44.4499 0)
+		(property "Value" "0.1uF"
+			(at 128.27 44.4499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4399,7 +4607,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 122.8852 46.99 0)
+			(at 125.4252 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4408,7 +4616,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 121.92 43.18 0)
+			(at 124.46 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4417,12 +4625,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 121.92 43.18 0)
+			(at 124.46 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Custom Field" ""
+			(at 124.46 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purpose" ""
+			(at 124.46 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
