@@ -4131,6 +4131,16 @@
 		)
 		(uuid "2e502329-8065-4c60-bb1f-b6cc54efc1ed")
 	)
+	(label "Vcc"
+		(at 260.35 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ebcfc3b-6bcc-469b-97f9-20247019f92e")
+	)
 	(label "SDA"
 		(at 170.18 142.24 180)
 		(effects
