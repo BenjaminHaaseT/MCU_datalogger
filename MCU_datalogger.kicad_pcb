@@ -169,6 +169,7 @@
 		(property "Reference" "H2"
 			(at 0 -3.05 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "18f014a8-dad1-4415-b973-bf7db77b8df0")
 			(effects
 				(font
@@ -1045,7 +1046,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 -1.68 0)
+			(at 1.1 -1.68 0)
 			(layer "F.SilkS")
 			(uuid "69f5656c-db38-4a60-a881-d5584f5c4af2")
 			(effects
@@ -1865,7 +1866,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.68 0)
+			(at 1.15 -1.55 0)
 			(layer "F.SilkS")
 			(uuid "27443721-26f7-4288-b506-575e4ff03dd9")
 			(effects
@@ -2088,7 +2089,7 @@
 		(uuid "347175c7-3a13-48c6-8450-91e4d7f0f557")
 		(at 95.495 48.72)
 		(property "Reference" "U4"
-			(at -2.795 -6.79 0)
+			(at -3.842124 -6.179 0)
 			(layer "F.SilkS")
 			(uuid "9f5a1755-6c42-474f-90fe-5302d5591744")
 			(effects
@@ -3315,6 +3316,7 @@
 		(property "Reference" "H4"
 			(at 0 -3.05 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "266a8444-c42c-4294-bc0b-891687acf50a")
 			(effects
 				(font
@@ -3412,7 +3414,7 @@
 		(descr "Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
-			(at 0 -2.77 0)
+			(at -2.35 0.05 180)
 			(layer "F.SilkS")
 			(uuid "ff98820f-49ab-4a01-a457-748ee6e694b8")
 			(effects
@@ -3712,7 +3714,7 @@
 		(at 76.25 57.35 90)
 		(descr "SMD2520/2, Crystal, 5.0x3.2mm package, SMD, hand-soldering, generated with kicad-footprint-generator make_crystal.py, http://www.icbase.com/File/PDF/HKC/HKC00061008.pdf")
 		(property "Reference" "Y1"
-			(at 0 -2.8 90)
+			(at 5.15 0.05 180)
 			(layer "F.SilkS")
 			(uuid "de7b591d-4c15-470a-8cd4-74d2d0937655")
 			(effects
@@ -4128,7 +4130,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at 0 -1.65 0)
+			(at -0.85 -1.6 0)
 			(layer "F.SilkS")
 			(uuid "c2b10ff7-fa58-44f8-a574-a2a3af4fad1c")
 			(effects
@@ -4353,7 +4355,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at -0.1125 0.1 0)
+			(at -0.0125 -1.7 0)
 			(layer "F.SilkS")
 			(uuid "46b573d6-a9d1-453e-9d3a-3ca541f7ff01")
 			(effects
@@ -4590,6 +4592,7 @@
 		(property "Reference" "H3"
 			(at -3.25 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "dce45160-bfd4-4f4a-9d1d-bfd074b396aa")
 			(effects
 				(font
@@ -4687,7 +4690,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 -1.65 0)
+			(at 1.15 -1.55 0)
 			(layer "F.SilkS")
 			(uuid "a4ba65e3-0c18-427d-96f2-2f154da300de")
 			(effects
@@ -4911,7 +4914,7 @@
 		(at 96 60 180)
 		(descr "SMD2520/2, Crystal, 5.0x3.2mm package, SMD, hand-soldering, generated with kicad-footprint-generator make_crystal.py, http://www.icbase.com/File/PDF/HKC/HKC00061008.pdf")
 		(property "Reference" "Y2"
-			(at 0 -2.8 0)
+			(at -3.9 2.7 0)
 			(layer "F.SilkS")
 			(uuid "b6d2afea-6827-4107-8da4-f4e4c8258178")
 			(effects
@@ -5102,7 +5105,7 @@
 		(descr "Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x04 2.54mm single row")
 		(property "Reference" "J3"
-			(at 0 -2.77 90)
+			(at -2.604 -0.064 180)
 			(layer "F.SilkS")
 			(uuid "10c56f1e-bca8-4115-93b3-64e2f404d178")
 			(effects
@@ -5403,7 +5406,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0 -1.65 0)
+			(at 1.0375 -1.57 0)
 			(layer "F.SilkS")
 			(uuid "947ffd1c-9013-4cbe-8840-558be174aad6")
 			(effects
@@ -6051,7 +6054,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at 0.0975 -0.09 0)
+			(at -0.0375 -1.7 0)
 			(layer "F.SilkS")
 			(uuid "f0acb4bc-872c-4eb0-b4c8-621e1ee4a8d5")
 			(effects
@@ -6738,6 +6741,7 @@
 		(property "Reference" "H1"
 			(at 3.35 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "59e3e4a4-fcae-43d1-b7eb-50c5c420121d")
 			(effects
 				(font
@@ -7087,7 +7091,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 -1.65 0)
+			(at 1.05 -1.6 0)
 			(layer "F.SilkS")
 			(uuid "b3fe30c2-40a8-4d98-bc4c-d7c68be560b9")
 			(effects
@@ -7312,7 +7316,7 @@
 		(descr "Through hole straight socket strip, 2x03, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at -1.27 2.77 180)
+			(at 1.06 2.475 180)
 			(layer "F.SilkS")
 			(uuid "fdda6698-3c5f-444d-b443-b3bb98fe19f4")
 			(effects
@@ -8968,14 +8972,6 @@
 		(layer "F.Cu")
 		(net 5)
 		(uuid "4e8c567c-d649-4a78-98c8-e027574abf3f")
-	)
-	(segment
-		(start 98.1 58.5)
-		(end 98.1 58.42)
-		(width 0.2)
-		(layer "F.Cu")
-		(net 5)
-		(uuid "4edb6f27-2ada-44e7-a449-f7295f4709d7")
 	)
 	(segment
 		(start 98.1 57.8664)
