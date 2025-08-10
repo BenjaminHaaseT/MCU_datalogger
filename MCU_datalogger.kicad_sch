@@ -4451,6 +4451,16 @@
 		)
 		(uuid "df9cc9eb-70dd-4059-843a-378bb618bf29")
 	)
+	(label "ABC123"
+		(at 185.42 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e18bf029-941d-4cdc-9384-5ed07e35001a")
+	)
 	(label "SCL"
 		(at 41.91 41.91 180)
 		(effects

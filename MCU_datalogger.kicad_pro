@@ -525,6 +525,10 @@
       {
         "netclass": "Power",
         "pattern": "Vcc"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/ABC123"
       }
     ]
   },
@@ -533,7 +537,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "/home/benjamin-haase/pcb/projects/MCU_datalogger/MCU_datalogger_gerbers/",
+      "plot": "/home/benjamin-haase/pcb/projects/MCU_datalogger/4layer_MCU_datalogger_gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
