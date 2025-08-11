@@ -1199,7 +1199,7 @@
 		)
 		(uuid "ffed985e-6bbb-42db-82ae-ed84fc064568")
 	)
-	(hierarchical_label "SCL"
+	(hierarchical_label "SCL_I2C"
 		(shape passive)
 		(at 90.17 78.74 0)
 		(effects

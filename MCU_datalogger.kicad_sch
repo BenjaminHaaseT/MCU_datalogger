@@ -3833,16 +3833,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 39.37) (xy 234.95 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d817b8f0-7d50-4e99-b1fa-35e06f21b83a")
-	)
-	(wire
-		(pts
 			(xy 266.7 53.34) (xy 266.7 64.77)
 		)
 		(stroke
@@ -4001,7 +3991,7 @@
 		)
 		(uuid "004e4cea-5bf8-4203-8687-437b0f7a43fb")
 	)
-	(label "SCL"
+	(label "SCL_I2C"
 		(at 194.31 86.36 180)
 		(effects
 			(font
@@ -4011,7 +4001,7 @@
 		)
 		(uuid "00a8d93b-5033-4891-86b5-6bf00424de6c")
 	)
-	(label "SCL"
+	(label "SCL_I2C"
 		(at 49.53 151.13 0)
 		(effects
 			(font
@@ -4101,6 +4091,16 @@
 		)
 		(uuid "26cd55a5-fa2e-4279-9edb-3b2ca9ecb76a")
 	)
+	(label "SCL_I2C"
+		(at 196.85 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29d37010-b937-4bcd-9bca-85599e2529ac")
+	)
 	(label "Vcc"
 		(at 29.21 151.13 180)
 		(effects
@@ -4141,16 +4141,6 @@
 		)
 		(uuid "2ebcfc3b-6bcc-469b-97f9-20247019f92e")
 	)
-	(label "SDA"
-		(at 170.18 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30a7ff08-91f9-4420-80d7-8676a790f784")
-	)
 	(label "Vcc"
 		(at 77.47 143.51 180)
 		(effects
@@ -4161,7 +4151,7 @@
 		)
 		(uuid "38db0962-5eed-4755-b9a4-86c0c458153a")
 	)
-	(label "SCL"
+	(label "SCL_I2C"
 		(at 87.63 151.13 0)
 		(effects
 			(font
@@ -4290,6 +4280,16 @@
 			(justify left bottom)
 		)
 		(uuid "77cf359d-724e-4789-aafd-7942fc9cd027")
+	)
+	(label "SDA"
+		(at 196.85 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d841fab-a5eb-43ed-809b-f461da59c6c1")
 	)
 	(label "D8"
 		(at 196.85 147.32 0)
@@ -4451,17 +4451,7 @@
 		)
 		(uuid "df9cc9eb-70dd-4059-843a-378bb618bf29")
 	)
-	(label "ABC123"
-		(at 185.42 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e18bf029-941d-4cdc-9384-5ed07e35001a")
-	)
-	(label "SCL"
+	(label "SCL_I2C"
 		(at 41.91 41.91 180)
 		(effects
 			(font
@@ -4613,7 +4603,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330 Ohm"
+		(property "Value" "330"
 			(at 237.49 71.1199 0)
 			(effects
 				(font
@@ -4765,7 +4755,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k Ohm"
+		(property "Value" "4.7k"
 			(at 102.87 154.9399 0)
 			(effects
 				(font
@@ -5124,7 +5114,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k Ohm"
+		(property "Value" "10k"
 			(at 109.22 38.0999 0)
 			(effects
 				(font
@@ -5363,7 +5353,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k Ohm"
+		(property "Value" "4.7k"
 			(at 119.38 154.9399 0)
 			(effects
 				(font
@@ -5875,7 +5865,7 @@
 				)
 			)
 		)
-		(property "Value" "330 Ohm"
+		(property "Value" "330"
 			(at 161.29 42.7649 90)
 			(effects
 				(font
@@ -6310,7 +6300,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k Ohm"
+		(property "Value" "10k"
 			(at 95.1866 37.829 0)
 			(effects
 				(font
@@ -6907,7 +6897,7 @@
 				)
 			)
 		)
-		(property "Value" "10k Ohm"
+		(property "Value" "10k"
 			(at 184.15 85.09 90)
 			(effects
 				(font
@@ -7464,72 +7454,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 234.95 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef9ddd3c-e7b8-49b7-98be-5687214afb02")
-		(property "Reference" "#FLG01"
-			(at 234.95 37.465 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 234.95 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 234.95 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 234.95 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "396dfa9d-2b5b-4524-8144-dee1b55ca52a")
-		)
-		(instances
-			(project ""
-				(path "/ea7edfb4-e413-4647-a8ec-368076a1250d"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 123.19 36.83 0)
 		(unit 1)
@@ -7804,13 +7728,13 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 170.18 142.24 180)
+			(at 196.85 154.94 0)
 			(uuid "46561861-83f5-4aa1-912b-fec481414894")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "RESET" passive
@@ -7866,6 +7790,16 @@
 		(pin "D2" bidirectional
 			(at 196.85 124.46 0)
 			(uuid "cc3711c4-c524-4bb8-bfde-5437f961ef9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL_I2C" passive
+			(at 196.85 151.13 0)
+			(uuid "395831dd-b12f-43de-9f84-e571f84a6e2d")
 			(effects
 				(font
 					(size 1.27 1.27)
